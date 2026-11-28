@@ -170,7 +170,7 @@ h2 {
   margin: auto 0;
 }
 
-/* VENTANAS EMERGENTES (.modal-kiasy para no chocar con Bootstrap) */
+/* VENTANAS EMERGENTES  */
 .modal-kiasy {
   display: none;
   position: fixed;
@@ -288,7 +288,7 @@ h2 {
   transform: translateY(-2px);
 }
 
-/* ANUNCIO DE BIENVENIDA */
+/* bienvenida*/
 .modal-bienvenida {
   max-width: 460px;
   text-align: center;
@@ -328,7 +328,7 @@ h2 {
   cursor: pointer;
 }
 
-/* BOTÓN VOLVER ARRIBA */
+/* bpton arriba */
 .btn-subir {
   position: fixed;
   bottom: 25px;
@@ -404,9 +404,7 @@ h2 {
   }
 }
 
-/* =========================================
-   MODO OSCURO (MORADO SUAVE / INTERMEDIO)
-   ========================================= */
+/* modo oscuro*/
 body.modo-oscuro {
   background-color: #4a3566;
 }

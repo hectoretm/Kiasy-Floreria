@@ -1,4 +1,4 @@
-// --- 1. LÓGICA DEL MODAL DE PRODUCTOS ---
+
 const tarjetas = document.querySelectorAll('.tarjeta');
 const modal = document.getElementById('modalProducto');
 const modalImg = document.getElementById('modalImg');
@@ -35,7 +35,6 @@ modal.addEventListener('click', (e) => {
   }
 });
 
-// --- 2. LÓGICA DEL ANUNCIO DE BIENVENIDA ---
 const modalBienvenida = document.getElementById('modalBienvenida');
 const btnCerrarBienvenida = document.getElementById('cerrarBienvenida');
 const btnEntrar = document.getElementById('btnEntrar');
@@ -62,7 +61,7 @@ document.addEventListener('keydown', (e) => {
   }
 });
 
-// --- 3. MODO OSCURO Y CAMBIO DE ICONO SOL / LUNA ---
+// modo oscuro ---
 const btnTema = document.getElementById('btnTema');
 const iconoTema = document.getElementById('iconoTema');
 
@@ -78,7 +77,7 @@ btnTema.addEventListener('click', () => {
   }
 });
 
-// --- 4. BOTÓN VOLVER ARRIBA ---
+// boton arriba ---
 const btnSubir = document.getElementById('btnSubir');
 const barraSuperior = document.querySelector('.barra');
 
